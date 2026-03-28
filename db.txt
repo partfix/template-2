@@ -1,0 +1,10 @@
+-- CHANGE THE TABLE/COLUMN NAMES TO MATCH YOUR SKILL TEST REQUIREMENTS
+
+CREATE TABLE /* YOUR_TABLE_NAME */ (
+    idNum       VARCHAR(20) PRIMARY KEY,  -- Student ID Number
+    campus      VARCHAR(50),              -- Campus Name
+    studFName   VARCHAR(50),              -- First Name
+    studLName   VARCHAR(50),              -- Last Name
+    amountPaid  DECIMAL(10,2),            -- Amount Paid
+    attended    VARCHAR(5)                -- Yes or No
+);
